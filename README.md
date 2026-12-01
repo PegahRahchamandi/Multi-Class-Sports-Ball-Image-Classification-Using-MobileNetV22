@@ -91,7 +91,7 @@ Project Structure
 ```text
 sports-ball-classification-mobilenetv2/
 │
-├── ComputerVisionProject.ipynb
+├── Multi-Class-Sports-Ball-Image-Classification-Using-MobileNetV2.ipynb
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
